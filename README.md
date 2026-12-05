@@ -5,6 +5,7 @@ Small projects I build while studying, in languages other than JavaScript (Pytho
 ## Projects
 
 <!-- PROJETOS:START -->
+- [Geral Teste](https://github.com/lsNicol/mini-projetos/tree/main/geral-teste) — descrição em breve
 <!-- PROJETOS:END -->
 
 ---
